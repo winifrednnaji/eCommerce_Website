@@ -1,6 +1,7 @@
 import PopUp from '../components/PopUp';
 import Nav from '../components/Nav';
 import Hero from '../components/Hero';
+import Banner from '../components/Banner';
 
 
 const Home = () => {
@@ -9,6 +10,7 @@ const Home = () => {
       <PopUp/> 
       <Nav/>  
       <Hero/>
+      <Banner/>
     </>
   )
 }
